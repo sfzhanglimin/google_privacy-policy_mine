@@ -1,0 +1,51 @@
+MODEL TOWN IDLE PRIVACY POLICY
+
+Effective date: December 27, 2026
+Developer: SkyTech
+App: Model Town Idle (com.sky.modeltownidle)
+Contact: sfzhanglimin@gmail.com
+Chinese version: https://github.com/sfzhanglimin/google_privacy-policy_mine/blob/main/model_town_idle_privacy_policy_cn.txt
+
+Model Town Idle ("the Game", "we", "us", or "our") is a single-player idle game. This Privacy Policy explains how we handle information when you use the Game.
+
+1. INFORMATION WE COLLECT DIRECTLY
+
+We do not collect, transmit, or share personal information ourselves. The Game does not require you to create an account, sign in, or provide your name, email address, phone number, or other personal identifiers. We do not collect your contacts, photos, camera, or microphone.
+
+2. INFORMATION STORED ON YOUR DEVICE
+
+The Game stores game progress and settings locally on your device (for example, coins, building levels, technology level, saved timestamps, language, and music/sound preferences). When ads are available, a small local ad transaction log is also kept. This information stays on your device and is not sent to us. If you uninstall the Game or clear its app data, this local data will be deleted.
+
+3. ADVERTISING
+
+The Game may show optional rewarded video ads provided by third-party advertising partners, such as Google AdMob. When ads are shown, these partners may collect and share:
+
+- Approximate location, estimated from your IP address.
+- App interactions, such as app launches, taps, and video views.
+- Diagnostics, such as crash logs, app launch time, hang rate, and energy usage.
+- Device or other identifiers, such as the Android advertising ID and App set ID.
+
+These partners use the information for advertising and marketing, analytics, and fraud prevention, security, and compliance. Data is encrypted in transit using TLS. You can reset or delete your advertising ID in your device's Android settings. For more information, see Google's Privacy Policy (https://policies.google.com/privacy) and the Google Mobile Ads SDK data disclosure (https://developers.google.com/admob/android/privacy/play-data-disclosure).
+
+If you are using a version of the Game without advertising, this section does not apply.
+
+4. THIRD-PARTY SERVICES
+
+Apart from the advertising partners described above, the current version does not include third-party analytics, crash-reporting, or social-login SDKs. If we add other services, we will update this Privacy Policy and the Google Play Data Safety information before they take effect.
+
+5. CHILDREN'S PRIVACY
+
+The Game is not directed to children under 13 (or the minimum age required in your region). We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, please contact us and we will take appropriate steps to delete it.
+
+6. YOUR CHOICES AND DATA DELETION
+
+You can reset or delete your advertising ID in your device's Android settings. You can delete local game progress by clearing the Game's storage or uninstalling the Game. To ask a question or request deletion of data associated with advertising, contact us at sfzhanglimin@gmail.com. We will respond as required by applicable law. Advertising partners may process data under their own privacy policies; we can forward your request or direct you to their controls.
+
+7. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Privacy Policy from time to time. We will post the updated policy at this URL and update the Effective date above. If we make material changes, we will provide notice as required by applicable law.
+
+8. CONTACT US
+
+SkyTech
+Email: sfzhanglimin@gmail.com

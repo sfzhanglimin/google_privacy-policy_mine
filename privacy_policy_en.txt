@@ -1,13 +1,45 @@
-PRIVACY POLICY
+BUBBLE SHOOTER PRIVACY POLICY
 
-We do not collect and save from your social account in any form or sell any information to advertisers or other operators.
+Effective date: December 27, 2026
+Developer: SkyTech
+App: Bubble Shooter (com.sky.bubbleShooter)
+Contact: sfzhanglimin@gmail.com
+Chinese version: https://github.com/sfzhanglimin/google_privacy-policy_mine/blob/main/privacy_policy_cn.txt
 
-Personal information
+This Privacy Policy explains how SkyTech ("we", "us", or "our") handles information in connection with the Bubble Shooter mobile game ("the Game" or "the App").
 
-When you share information through social accounts may be asked to enter the account and password, but that information is management by the system. App does not save account and password in any form or collect and save any personal information in any form on your social account.
+1. INFORMATION WE COLLECT DIRECTLY
 
-Privacy Policy Terms
+We do not collect, transmit, or store personal information ourselves. The Game does not require you to create an account or sign in, and does not ask for your name, email address, phone number, contacts, photos, camera, or microphone. Game progress and settings are stored locally on your device. You can delete this local data by clearing the App's data or uninstalling the App.
 
-Use this App mean you agree to the terms and conditions of this Privacy Policy. If you do not agree to this policy, please do not use this App. We reserve the right, in our decision to change, modify, add or remove portions of this policy at any time. Please check this page periodically for any changes. Publish any changes to these terms if you continue to use our App future will mean that you have accepted these adjustments.
+2. ADVERTISING
 
-E-Mail : sfzhanglimin@gmail.com
+The Game contains advertisements provided by third-party advertising networks. These advertising partners may collect and process information such as:
+
+- Device or other identifiers, including the Android advertising ID and App set ID.
+- Approximate location derived from your IP address.
+- App usage and interaction information, such as app launches, taps, and ad views.
+- Diagnostic and performance information, such as crash logs, app launch time, and performance data.
+
+The partners use this information to display and measure advertisements, provide analytics, prevent fraud and abuse, and comply with their legal obligations. Their processing is governed by their own privacy policies. You can reset or delete your advertising ID in your device's Android settings.
+
+3. THIRD-PARTY SERVICES
+
+The Game uses third-party advertising services as described above. We may add other service providers in the future. If we do, we will update this Privacy Policy and the Google Play Data Safety information before those services take effect.
+
+4. CHILDREN'S PRIVACY
+
+We do not knowingly collect personal information from children. If you are a parent or guardian and believe that a child has provided personal information to us, please contact us at sfzhanglimin@gmail.com and we will take appropriate steps to delete it.
+
+5. YOUR CHOICES AND DATA DELETION
+
+You can reset or delete your advertising ID in Android settings. You can delete local game progress by clearing the App's storage or uninstalling the App. To ask a question or request deletion of data associated with advertising, contact us at sfzhanglimin@gmail.com. Advertising partners may process data under their own privacy policies; we can forward your request or direct you to their controls. We will respond as required by applicable law.
+
+6. CHANGES TO THIS POLICY
+
+We may update this Privacy Policy from time to time. We will post the updated policy at this URL and update the Effective date above. If we make material changes, we will provide notice as required by applicable law.
+
+7. CONTACT
+
+SkyTech
+Email: sfzhanglimin@gmail.com
