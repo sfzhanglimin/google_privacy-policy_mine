@@ -1,6 +1,6 @@
 MODEL TOWN IDLE PRIVACY POLICY
 
-Effective date: December 27, 2026
+Effective date: December 29, 2026
 Developer: SkyTech
 App: Model Town Idle (com.sky.modeltownidle)
 Contact: sfzhanglimin@gmail.com
@@ -18,12 +18,12 @@ The Game stores game progress and settings locally on your device (for example, 
 
 3. ADVERTISING
 
-The Game may show optional rewarded video ads provided by third-party advertising partners, such as Google AdMob. When ads are shown, these partners may collect and share:
+The Game may show ads provided by third-party advertising partners, such as Google AdMob, including app-open ads shown when the Game launches and optional rewarded video ads. When ads are shown, these partners may collect and share:
 
 - Approximate location, estimated from your IP address.
 - App interactions, such as app launches, taps, and video views.
 - Diagnostics, such as crash logs, app launch time, hang rate, and energy usage.
-- Device or other identifiers, such as the Android advertising ID and App set ID.
+- Device or other identifiers, such as the Android advertising ID and app set ID.
 
 These partners use the information for advertising and marketing, analytics, and fraud prevention, security, and compliance. Data is encrypted in transit using TLS. You can reset or delete your advertising ID in your device's Android settings. For more information, see Google's Privacy Policy (https://policies.google.com/privacy) and the Google Mobile Ads SDK data disclosure (https://developers.google.com/admob/android/privacy/play-data-disclosure).
 
@@ -43,9 +43,8 @@ You can reset or delete your advertising ID in your device's Android settings. Y
 
 7. CHANGES TO THIS PRIVACY POLICY
 
-We may update this Privacy Policy from time to time. We will post the updated policy at this URL and update the Effective date above. If we make material changes, we will provide notice as required by applicable law.
+We may update this Privacy Policy from time to time. We will post the updated policy at this URL and update the "Effective date" above. If we make material changes, we will provide notice as required by applicable law.
 
 8. CONTACT US
 
-SkyTech
-Email: sfzhanglimin@gmail.com
+If you have questions about this Privacy Policy or the Game, contact us at sfzhanglimin@gmail.com.
